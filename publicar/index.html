@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Qué publicar — Podcasts en 4 idiomas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --fondo:#07091a; --tarjeta:rgba(255,255,255,.05); --borde:rgba(201,146,42,.3); --oro:#e8c46a; --oro2:#c9922a; --texto:#f2f0eb; --tenue:#a8aec8; --ok:#6fcf97; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.6 'DM Sans', system-ui, sans-serif;
+  background-image: radial-gradient(ellipse 70% 40% at 15% 0%, rgba(180,110,30,.22), transparent 60%), radial-gradient(ellipse 70% 40% at 90% 100%, rgba(30,50,140,.32), transparent 60%);
+  background-attachment: fixed; }
+.envoltura { max-width:640px; margin:0 auto; padding:24px 16px 60px; }
+h1 { color:var(--oro); font-size:1.7rem; line-height:1.2; margin:0 0 6px; }
+.sub { color:var(--tenue); margin:0 0 20px; }
+.paso { background:var(--tarjeta); border:1px solid var(--borde); border-radius:16px; padding:18px; margin:16px 0; }
+.paso.hecho { opacity:.55; border-color:var(--ok); }
+.cab { display:flex; align-items:center; gap:12px; }
+.num { flex:0 0 36px; height:36px; border-radius:50%; background:linear-gradient(135deg,#e8c46a,#c9922a); color:#1a1205; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.paso.hecho .num { background:var(--ok); }
+h2 { font-size:1.2rem; margin:0; flex:1; }
+.marca { font-size:.9rem; color:var(--tenue); display:flex; align-items:center; gap:6px; cursor:pointer; white-space:nowrap; }
+.marca input { width:20px; height:20px; accent-color:var(--ok); }
+ol { padding-left:22px; margin:12px 0; }
+li { margin:6px 0; }
+.texto { background:rgba(0,0,0,.35); border:1px dashed var(--borde); border-radius:10px; padding:12px; white-space:pre-wrap; font-size:.95rem; margin:10px 0; word-break:break-word; }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 16px; border-radius:12px; border:0; cursor:pointer;
+  background:linear-gradient(135deg,#e8c46a,#c9922a); color:#1a1205; font:700 1rem 'DM Sans', sans-serif; text-decoration:none; margin:4px 6px 4px 0; }
+.btn.sec { background:transparent; color:var(--texto); border:1px solid var(--borde); font-weight:500; }
+.img { width:100%; max-width:260px; border-radius:12px; display:block; margin:10px 0; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+.nota { font-size:.88rem; color:var(--tenue); }
+.no { border-left:3px solid #eb5757; padding-left:10px; }
+.aviso { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#1b2140; border:1px solid var(--ok); color:var(--ok); padding:10px 18px; border-radius:10px; display:none; z-index:9; }
+a { color:var(--oro); }
+</style>
+</head>
+<body>
+<div class="envoltura">
+  <h1>📣 Qué publicar: podcasts en 4 idiomas</h1>
+  <p class="sub">Anuncio de los podcasts en indonesio, ruso, hindi y árabe. Son 3 publicaciones, unos 10 minutos en total.
+  Ábrela desde el móvil: cada texto tiene su botón <b>Copiar</b> y cada imagen su botón <b>Descargar</b>.
+  Las casillas ✔ se guardan en este móvil para que sepas por dónde vas.</p>
+
+  <!-- 1. FACEBOOK -->
+  <div class="paso" id="p1">
+    <div class="cab"><div class="num">1</div><h2>Facebook (perfil Print Book)</h2>
+      <label class="marca"><input type="checkbox" data-paso="p1"> Hecho</label></div>
+    <ol>
+      <li>Descarga la imagen cuadrada:<br>
+        <img class="img" src="cuadrada.png" alt="Imagen cuadrada del anuncio">
+        <a class="btn sec" href="cuadrada.png" download="podcasts-idiomas.png">⬇️ Descargar imagen cuadrada</a>
+        <div class="nota">En iPhone: si se abre la imagen, mantén el dedo encima → «Guardar en Fotos».</div></li>
+      <li>En la app de Facebook, entra en el perfil <b>Print Book</b> → <b>¿Qué estás pensando?</b></li>
+      <li>Copia este texto y pégalo:
+        <div class="texto" id="t-fb">La reflexión diaria del Libro Gris ya se puede escuchar también en indonesio, ruso, hindi y árabe. Unos tres minutos cada mañana, gratis. La voz es sintética y preferimos decirlo; si alguno es tu lengua materna y quieres prestar tu voz, escríbenos. Si conoces a alguien a quien le sirva, compártelo. Enlaces en el primer comentario.</div>
+        <button class="btn" data-copiar="t-fb">📋 Copiar texto del post</button></li>
+      <li>Pulsa <b>Foto/video</b>, elige la imagen que descargaste y pulsa <b>Publicar</b>.</li>
+      <li>En cuanto se publique, abre el post y escribe el <b>primer comentario</b> con los enlaces:
+        <div class="texto" id="t-com">🇮🇩 Bahasa Indonesia: https://grey-book-reflections.nabookiestranslations.org/podcast/id/
+🇷🇺 Русский: https://grey-book-reflections.nabookiestranslations.org/podcast/ru/
+🇮🇳 हिन्दी: https://grey-book-reflections.nabookiestranslations.org/podcast/hi/
+🇸🇦 العربية: https://grey-book-reflections.nabookiestranslations.org/podcast/ar/</div>
+        <button class="btn" data-copiar="t-com">📋 Copiar comentario</button>
+        <div class="nota">Los enlaces van en el comentario, no en el post: Facebook muestra menos los posts que llevan enlaces.</div></li>
+    </ol>
+  </div>
+
+  <!-- 2. INSTAGRAM -->
+  <div class="paso" id="p2">
+    <div class="cab"><div class="num">2</div><h2>Historia de Instagram (@printbook561)</h2>
+      <label class="marca"><input type="checkbox" data-paso="p2"> Hecho</label></div>
+    <ol>
+      <li>Descarga la imagen vertical:<br>
+        <img class="img" src="historia.png" alt="Imagen vertical para historia">
+        <a class="btn sec" href="historia.png" download="podcasts-idiomas-historia.png">⬇️ Descargar imagen vertical</a></li>
+      <li>En Instagram pulsa <b>＋</b> → <b>Historia</b> y elige esa imagen.</li>
+      <li>Pulsa el icono de <b>sticker</b> (la carita cuadrada arriba) → <b>Enlace</b> y pega esta dirección:
+        <div class="texto" id="t-ig">https://grey-book-reflections.nabookiestranslations.org/gratis/</div>
+        <button class="btn" data-copiar="t-ig">📋 Copiar enlace</button></li>
+      <li>En «Personalizar texto del sticker» escribe: <b>Escúchalo gratis</b>. Colócalo en la parte de abajo, sin tapar el texto de la imagen.</li>
+      <li>Pulsa <b>Tu historia</b> para publicarla.</li>
+    </ol>
+  </div>
+
+  <!-- 3. GRUPO -->
+  <div class="paso" id="p3">
+    <div class="cab"><div class="num">3</div><h2>Grupo «Na bookies» (WhatsApp)</h2>
+      <label class="marca"><input type="checkbox" data-paso="p3"> Hecho</label></div>
+    <ol>
+      <li>Abre el grupo, adjunta la <b>imagen cuadrada</b> del paso 1 (ya la tienes en Fotos).</li>
+      <li>Copia este texto y pégalo como pie de la imagen:
+        <div class="texto" id="t-wa">La reflexión diaria del Libro Gris ya se puede escuchar también en indonesio, ruso, hindi y árabe. Unos tres minutos cada mañana, gratis. La voz es sintética y preferimos decirlo; si alguno es tu lengua materna y quieres prestar tu voz, escríbenos. Si conoces a alguien a quien le sirva, compártelo 🙏
+
+🇮🇩 Bahasa Indonesia: https://grey-book-reflections.nabookiestranslations.org/podcast/id/
+🇷🇺 Русский: https://grey-book-reflections.nabookiestranslations.org/podcast/ru/
+🇮🇳 हिन्दी: https://grey-book-reflections.nabookiestranslations.org/podcast/hi/
+🇸🇦 العربية: https://grey-book-reflections.nabookiestranslations.org/podcast/ar/</div>
+        <button class="btn" data-copiar="t-wa">📋 Copiar mensaje</button></li>
+      <li>Envía.</li>
+    </ol>
+  </div>
+
+  <div class="paso">
+    <div class="cab"><h2>🚫 No hace falta</h2></div>
+    <p class="no">TikTok: no publicar este anuncio (allí los anuncios de podcast no funcionan; lo que va bien son fotos reales).</p>
+    <p class="no">YouTube: nada que hacer. Los Shorts de diciembre en inglés, indonesio, ruso, hindi y árabe ya están programados a las 15:00 y llevan el enlace al podcast.</p>
+  </div>
+
+  <div class="paso">
+    <div class="cab"><h2>➕ Opcional (cuando tengas un rato)</h2></div>
+    <ol>
+      <li><b>Facebook:</b> cambia el enlace del perfil por <span class="texto" id="t-gr" style="display:inline;padding:2px 6px">https://grey-book-reflections.nabookiestranslations.org/gratis/</span>
+        <button class="btn sec" data-copiar="t-gr">📋 Copiar</button><br>
+        <span class="nota">Perfil → Editar perfil → Detalles/Enlaces → Sitio web.</span></li>
+      <li><b>Podcast Index</b> (otro directorio de podcasts): entra en <a href="https://podcastindex.org/add" target="_blank" rel="noopener">podcastindex.org/add</a>, resuelve la casilla «No soy un robot» y añade cada feed:
+        <div class="texto" id="t-feeds">https://podcast.nabookiestranslations.org/id/feed.xml
+https://podcast.nabookiestranslations.org/ru/feed.xml
+https://podcast.nabookiestranslations.org/hi/feed.xml
+https://podcast.nabookiestranslations.org/ar/feed.xml</div>
+        <button class="btn sec" data-copiar="t-feeds">📋 Copiar los 4 feeds</button>
+        <div class="nota">Si no lo haces, no pasa nada: suele importarlos solo desde Apple en unos días.</div></li>
+    </ol>
+  </div>
+
+  <p class="nota">Página interna, sin enlaces desde la web y oculta a los buscadores. Cuando termines, avísale a Claude para marcarlo en el seguimiento.</p>
+</div>
+<div class="aviso" id="aviso">✓ Copiado</div>
+<script>
+function avisar(){ var a=document.getElementById('aviso'); a.style.display='block'; setTimeout(function(){a.style.display='none';},1600); }
+document.querySelectorAll('[data-copiar]').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t=document.getElementById(b.getAttribute('data-copiar')).innerText;
+    if (navigator.clipboard) { navigator.clipboard.writeText(t).then(avisar, function(){ prompt('Copia el texto:', t); }); }
+    else { prompt('Copia el texto:', t); }
+  });
+});
+document.querySelectorAll('[data-paso]').forEach(function(c){
+  var k='publicar-podcasts-'+c.getAttribute('data-paso'), p=document.getElementById(c.getAttribute('data-paso'));
+  try { c.checked = localStorage.getItem(k)==='1'; } catch(e){}
+  p.classList.toggle('hecho', c.checked);
+  c.addEventListener('change', function(){ try{ localStorage.setItem(k, c.checked?'1':'0'); }catch(e){} p.classList.toggle('hecho', c.checked); });
+});
+</script>
+</body>
+</html>
