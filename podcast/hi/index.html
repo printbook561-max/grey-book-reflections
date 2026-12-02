@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ग्रे बुक प्रतिबिंब — Podcast</title>
+<meta name="description" content="रिकवरी का दैनिक चिंतन: हर सुबह एक विचार, लगभग तीन मिनट में">
+<meta property="og:title" content="ग्रे बुक प्रतिबिंब — Podcast">
+<meta property="og:description" content="हर सुबह रिकवरी का एक चिंतन, दिन की शुरुआत के लिए लगभग तीन मिनट। हमेशा निःशुल्क।">
+<meta property="og:image" content="https://media.nabookiestranslations.org/podcast/hi/portada.jpg">
+<meta property="og:type" content="website">
+<link rel="alternate" type="application/rss+xml" title="ग्रे बुक प्रतिबिंब — नशे से रिकवरी के लिए दैनिक चिंतन" href="https://podcast.nabookiestranslations.org/hi/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root { --fondo:#07091a; --tarjeta:rgba(255,255,255,.045); --borde:rgba(201,146,42,.28); --oro:#e8c46a; --oro2:#c9922a; --texto:#f2f0eb; --tenue:#a8aec8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.7 'Noto Sans Devanagari', 'DM Sans', system-ui, sans-serif;
+  background-image: radial-gradient(ellipse 70% 40% at 15% 0%, rgba(180,110,30,.22), transparent 60%), radial-gradient(ellipse 70% 40% at 90% 100%, rgba(30,50,140,.32), transparent 60%);
+  background-attachment: fixed; }
+.envoltura { max-width:560px; margin:0 auto; padding:28px 16px 48px; text-align:center; }
+.portada { width:220px; height:220px; border-radius:18px; box-shadow:0 14px 40px rgba(0,0,0,.55); }
+h1 { font-weight:600; font-size:2rem; line-height:1.2; color:var(--oro); margin:18px 0 8px; }
+p { margin:8px 0; }
+.peq { font-size:.88rem; color:var(--tenue); }
+.btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:15px 18px; margin:10px 0 0; border-radius:14px;
+  border:1px solid var(--borde); background:var(--tarjeta); color:var(--texto); text-decoration:none; font:500 1rem/1.4 inherit; font-family:inherit; cursor:pointer; }
+.btn:hover { border-color:var(--oro2); }
+.btn.principal { background:linear-gradient(135deg,#e8c46a,#c9922a); color:#1a1205; border:0; font-weight:700; }
+audio { width:100%; margin-top:18px; }
+.feed { font:12px/1.3 monospace; color:var(--tenue); word-break:break-all; margin-top:6px; direction:ltr; }
+footer { margin-top:30px; font-size:.82rem; color:var(--tenue); }
+footer a { color:var(--oro); }
+.aviso { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#1b2140; border:1px solid var(--borde); padding:10px 16px; border-radius:10px; display:none; }
+</style>
+</head>
+<body>
+<div class="envoltura">
+  <img class="portada" src="https://media.nabookiestranslations.org/podcast/hi/portada.jpg" alt="ग्रे बुक प्रतिबिंब">
+  <h1>🇮🇳 ग्रे बुक प्रतिबिंब</h1>
+  <p>हर सुबह रिकवरी का एक चिंतन, दिन की शुरुआत के लिए लगभग तीन मिनट। हमेशा निःशुल्क।</p>
+  <a class="btn" href="https://podcasts.apple.com/podcast/id6841891305" target="_blank" rel="noopener">🟣 Apple Podcasts पर सुनें</a>
+<button class="btn" type="button" onclick="copiar()">📋 किसी और ऐप के लिए RSS पता कॉपी करें</button>
+  <p class="feed">https://podcast.nabookiestranslations.org/hi/feed.xml</p>
+  <audio id="audio" controls preload="none"></audio>
+  <a class="btn principal" id="hoy" href="/hi/">📖 आज का चिंतन पढ़ें</a>
+  <p class="peq" style="margin-top:18px">ये एपिसोड कंप्यूटर से बनी कृत्रिम आवाज़ में पढ़े गए हैं; अगर हिंदी आपकी मातृभाषा है और आप इस प्रोजेक्ट को अपनी आवाज़ देना चाहते हैं, तो हमें reflexiones@nabookiestranslations.org पर लिखें।</p>
+  <footer>
+    <p>प्रिंट बुक्स एक स्वतंत्र प्रोजेक्ट है: यह नारकोटिक्स एनोनिमस या किसी अन्य बारह कदम फ़ेलोशिप से संबद्ध नहीं है और न ही उनके द्वारा समर्थित है, और यह पॉडकास्ट चिकित्सकीय या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।</p>
+    <p>CC BY-NC-ND 4.0 · Print Books · <a href="/hi/">चिंतनों पर वापस जाएँ</a> · <a href="mailto:reflexiones@nabookiestranslations.org">reflexiones@nabookiestranslations.org</a></p>
+  </footer>
+</div>
+<div class="aviso" id="aviso">✓ कॉपी हो गया</div>
+<script>
+(function () {
+  var M = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var h = new Date(), d = h.getDate(), m = h.getMonth();
+  document.getElementById('hoy').href = '/hi/' + M[m] + '-' + d + '/';
+  document.getElementById('audio').src = 'https://media.nabookiestranslations.org/hi/' + String(m + 1).padStart(2, '0') + '-' + String(d).padStart(2, '0') + '.mp3';
+})();
+function copiar() {
+  var t = 'https://podcast.nabookiestranslations.org/hi/feed.xml';
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () {
+    var a = document.getElementById('aviso'); a.style.display = 'block'; setTimeout(function () { a.style.display = 'none'; }, 1800);
+  }, function () { prompt('RSS', t); });
+}
+</script>
+</body>
+</html>
