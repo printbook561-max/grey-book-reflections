@@ -41,6 +41,9 @@ audio { width:100%; margin-top:14px; }
 ol { margin:6px 0 0; padding-left:20px; }
 footer { margin-top:30px; text-align:center; font-size:.82rem; color:var(--tenue); }
 footer p { margin:6px 0; }
+.idioma { margin-top:18px; padding-top:16px; border-top:1px solid rgba(201,146,42,.18); }
+.idioma h3 { margin:0; font-size:1.1rem; font-weight:700; }
+.idioma .tit { margin:2px 0 0; font-family:'Cormorant Garamond', Georgia, serif; font-size:1.3rem; color:var(--oro); }
 .aviso { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:#1b2140; border:1px solid var(--borde); padding:10px 16px; border-radius:10px; display:none; }
 </style>
 </head>
@@ -64,6 +67,43 @@ footer p { margin:6px 0; }
     <div class="feed"><input id="feed" readonly value="https://podcast.nabookiestranslations.org/es/feed.xml"><button type="button" onclick="copiar('feed')">Copiar</button></div>
     <audio id="audio" controls preload="none"></audio>
     <p class="peq" id="audio-txt"></p>
+  </section>
+
+  <section id="idiomas">
+    <h2>🌍 En otros idiomas</h2>
+    <p>El mismo podcast diario, en más idiomas. Estas versiones se leen con voz sintética (generada por computadora); si hablas el idioma y quieres grabarlas con tu voz, escríbenos.</p>
+    <p class="peq">¿Conoces a alguien en recuperación que hable alguno de estos idiomas? Pásale su enlace.</p>
+
+    <div class="idioma" lang="id">
+      <h3>🇮🇩 Bahasa Indonesia <span class="peq">· indonesio</span></h3>
+      <p class="tit">Renungan Buku Abu-abu</p>
+      <a class="btn" href="https://open.spotify.com/show/5Z8T5pW0agxlqiE98UHd6m" target="_blank" rel="noopener">🟢 Spotify</a>
+      <a class="btn" href="https://podcasts.apple.com/podcast/id6841891287" target="_blank" rel="noopener">🟣 Apple Podcasts</a>
+      <div class="feed"><input id="feed-id" readonly value="https://podcast.nabookiestranslations.org/id/feed.xml"><button type="button" onclick="copiar('feed-id')">RSS</button></div>
+    </div>
+
+    <div class="idioma" lang="ru">
+      <h3>🇷🇺 Русский <span class="peq">· ruso</span></h3>
+      <p class="tit">Размышления Серой Книги</p>
+      <a class="btn" href="https://podcasts.apple.com/podcast/id6841890916" target="_blank" rel="noopener">🟣 Apple Podcasts</a>
+      <div class="feed"><input id="feed-ru" readonly value="https://podcast.nabookiestranslations.org/ru/feed.xml"><button type="button" onclick="copiar('feed-ru')">RSS</button></div>
+    </div>
+
+    <div class="idioma" lang="hi">
+      <h3>🇮🇳 हिन्दी <span class="peq">· hindi</span></h3>
+      <p class="tit">ग्रे बुक प्रतिबिंब</p>
+      <a class="btn" href="https://podcasts.apple.com/podcast/id6841891305" target="_blank" rel="noopener">🟣 Apple Podcasts</a>
+      <div class="feed"><input id="feed-hi" readonly value="https://podcast.nabookiestranslations.org/hi/feed.xml"><button type="button" onclick="copiar('feed-hi')">RSS</button></div>
+    </div>
+
+    <div class="idioma" lang="ar" dir="rtl">
+      <h3>🇸🇦 العربية <span class="peq">· árabe</span></h3>
+      <p class="tit">تأملات الكتاب الرمادي</p>
+      <a class="btn" href="https://podcasts.apple.com/podcast/id6841891718" target="_blank" rel="noopener">🟣 Apple Podcasts</a>
+      <div class="feed" dir="ltr"><input id="feed-ar" readonly value="https://podcast.nabookiestranslations.org/ar/feed.xml"><button type="button" onclick="copiar('feed-ar')">RSS</button></div>
+    </div>
+
+    <p class="peq" style="margin-top:14px">Hindi y árabe llegarán también a Spotify en los próximos días. Inglés y portugués, en enero. El botón «RSS» copia la dirección para cualquier otra aplicación de podcasts.</p>
   </section>
 
   <section id="leer">
